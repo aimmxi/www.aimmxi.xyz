@@ -26,8 +26,7 @@ main{
 }
 
 .bg-noise{
-    background: url("/assets/img/bgs/noise.png");
-    opacity: 0.095;
+	background-repeat: repeat;
     position: fixed;
     width: 100vw;
     height: 100vh;
