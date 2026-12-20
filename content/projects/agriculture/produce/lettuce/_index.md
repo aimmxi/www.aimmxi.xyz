@@ -1,4 +1,4 @@
 ---
 title: "Lettuce"
-layout: "produce-sheet"
+layout: "simple-post"
 ---

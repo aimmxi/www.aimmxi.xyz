@@ -6,8 +6,7 @@ subtext: "TODO"
 speed: "55"
 delay: "750"
 categories: 
-    crops: "Crops"
-    fruits: "Fruits"
+    produce: "Produce Details"
     kb: "Knowledge"
     log: "Logs"
 ---

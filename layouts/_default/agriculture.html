@@ -16,7 +16,7 @@
 		{{ partial "abstract.html" . }}
 
 		<!-- Fetch all pages contained inside of this folder and sort them by title -->
-		{{ $items := sort .Pages ".Title" "desc" }}
+		{{ $items := sort .Pages ".Title" "asc" }}
 
 		<!-- Draw a item-group for each category (crops, fruit...). These are defined on the _index.md of agriculture -->
 		{{ range $cat_key, $cat_val := .Params.Categories }}
