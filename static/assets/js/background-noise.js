@@ -1,3 +1,7 @@
+/*
+ * Draws and shifts the background noise of the error screens. 
+ */
+
 // Constants
 // Dimms of the image that will contain the random noise
 const NOISE_WIDTH       = 300;  // (px) Width of the noise pattern 
