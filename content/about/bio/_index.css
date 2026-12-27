@@ -24,7 +24,7 @@ svg{visibility: hidden; height: 0px;}
 
 .showcase{
 	height: 95%;
-	overflow: visible;
+	overflow: hidden;
 	width: 0%;
 	background-color: #FFFFFF40;
 	border-left: 3px solid var(--cyan);
@@ -136,8 +136,8 @@ svg{visibility: hidden; height: 0px;}
 	z-index: -10;
 	width: 3rem;
 	height: 3rem;
-	background-image: url('/assets/img/ff.png');
-	transition: top 5s ease-in-out, left 5s ease-in-out;
+    filter: blur(0.35em);
+	transition: top 5s linear, left 5s linear;
 	animation: ffFadeIn 2s ease-in-out 2s forwards;
 	opacity: 0;
 }
@@ -146,7 +146,7 @@ svg{visibility: hidden; height: 0px;}
 /*----------Animations---------*/
 @keyframes dropDown {100% {margin-top: 1rem; margin-bottom: 0px;}}
 @keyframes expandShowcase {100% {width: 100%;}}
-@keyframes ffFadeIn {100% {opacity: 0.3;}}
+@keyframes ffFadeIn {100% {opacity: 0.4;}}
 
 
 /*----------Responsive Design---------*/

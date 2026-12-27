@@ -169,7 +169,7 @@
 @keyframes titleOverflow{
   	0% { overflow: hidden; white-space: nowrap; }
   	99% { overflow: hidden; white-space: nowrap; }
- 	100% { overflow: auto; white-space: wrap; }
+ 	100% { white-space: wrap; }
 }
 
 
