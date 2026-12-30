@@ -1,5 +1,5 @@
 /*----------Photos---------*/
-.thumb-c{
+.thumb-c {
 	margin: 0.5rem;
 	width: 13rem;
 	height: 13rem;
@@ -9,10 +9,10 @@
 	transition: border-color 0.3s ease-in-out;
 }
 
-.thumb-c:hover{border: 3px dashed var(--cyandark);}
-.thumb-c img{ object-fit: cover;}
+.thumb-c:hover { border: 3px dashed var(--cyandark); }
+.thumb-c img { object-fit: cover; }
 
-.overlay{
+.overlay {
 	display: none;
 	position: fixed;
 	z-index: 10;
@@ -26,24 +26,24 @@
 	flex-direction: column;
 }
 
-.overlay-img-c{
+.overlay-img-c {
 	width: 85%;
 	height: 85%;
 	margin: auto;
 }
 
-.overlay-img{
+.overlay-img {
 	max-width: 100%;
 	max-height: 100%;
 	border: 3px solid var(--cyan);
 	box-shadow: 0px 0px 40px black;
 }
 
-.overlay-label-c{
+.overlay-label-c {
 	padding-bottom: 30px;
 }
 
-.overlay-label{
+.overlay-label {
 	padding: 5px 10px 5px 10px;
 	background-color: var(--cyan);
 	box-shadow: 0px 0px 40px black;

@@ -1,5 +1,5 @@
 /*----------Blog entries---------*/
-.blog-title-c{
+.blog-title-c {
 	width: var(--titlewidth);
 	margin: 30px auto 30px auto;
 	padding: 20px;
@@ -9,7 +9,7 @@
 	box-sizing: border-box;
 }
 
-.details{
+.details {
 	margin-left: auto;
 	padding-left: 15px;
 	border-left: 3px dotted var(--cyan);

@@ -1,29 +1,29 @@
 /*----------Blog---------*/
-.other-links{
+.other-links {
 	margin-top: 10px;
 	width: 50%;
 	flex-wrap: wrap;
 }
 
-.blog-main{
+.blog-main {
 	background-color: black;
 	margin-top: 10px;
 	width: 65%;
 }
 
-.blog-table{width: 100%;}
+.blog-table { width: 100%; }
 
-.blog-table-header{
+.blog-table-header {
 	border-bottom: 3px solid var(--cyan);
 	padding: 5px;
 }
 
-.date{width: 20%; min-width: 115px;}
-.type{width: 20%;}
+.date { width: 20%; min-width: 115px; }
+.type { width: 20%; }
 
 
 /*----------Responsive Design---------*/
 /*----------Large---------*/
 @media screen and (max-width: 1024px) {
-	.blog-main{width: var(--bodywidth);}
+	.blog-main { width: var(--bodywidth); }
 }

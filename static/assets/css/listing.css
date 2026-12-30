@@ -1,22 +1,22 @@
 /*----------Listings---------*/
-.listing-main{
+.listing-main {
 	width: var(--bodywidth);
 	background-color: var(--greyshade);
 	backdrop-filter: blur(10px);
 	margin-top: 2rem;
 }
 
-.listing-elem{
+.listing-elem {
 	margin-top: 10px;
 	background-color: black;
 }
 
-.listing-img-c{
+.listing-img-c {
 	background-color: var(--grey);
 	width: 8rem;
 }
 
-.listing-img{
+.listing-img {
 	width: 100%;
 	height: 100%;
 	border-right: 3px solid var(--cyan);
@@ -24,23 +24,23 @@
 	margin: 0;
 }
 
-.listing-txt-c{
+.listing-txt-c {
 	margin: 1rem;
 	width: 70%;
 }
 
-.listing-txt{margin: 15px 0px 0px 0px;}
+.listing-txt { margin: 15px 0px 0px 0px; }
 
-.listing-view{
+.listing-view {
 	height: auto;
 	background-color: var(--cyan);
 	width: 150px;
 }
 
-.listing-desc{margin: auto 0px auto 0px;}
-.view-link:link{color: black;}
+.listing-desc { margin: auto 0px auto 0px; }
+.view-link:link { color: black; }
 
-.tag-view{
+.tag-view {
 	margin: 0px 10px 0px auto;
     flex-direction: column;
 	min-width: 9rem;
@@ -49,41 +49,41 @@
 /*----------Responsive Design---------*/
 /*----------Large---------*/
 @media screen and (max-width: 1024px) {
-	.listing-main{
+	.listing-main {
 		display: flex;
 		justify-content: center;
 		flex-wrap: wrap;
 	}
 
-	.listing-elem{
+	.listing-elem {
 		flex-direction: column;
 		margin: 0.5rem;
 		width: 15rem;
 		height: 37.5rem;
 	}
 
-	.listing-txt-c{
+	.listing-txt-c {
 		width: auto;
 		height: 100%;
 		margin: 1rem;
 	}
 	
-	.listing-img-c{width: 100%;}
+	.listing-img-c { width: 100%; }
 	
-	.listing-img{
+	.listing-img {
 		border-right: none;
 		border-bottom: 3px solid var(--cyan);
 	}
 
-	.listing-view{
+	.listing-view {
 		width: auto; 
 		padding: 0.5rem;
 	}
 
-	.tag-view{margin: 0.5rem 1.25rem 0.5rem 1.25rem;}
+	.tag-view { margin: 0.5rem 1.25rem 0.5rem 1.25rem; }
 }
 
 /*----------Small---------*/
 @media screen and (max-width: 640px) {
-	.listing-elem{width: 13rem;}
+	.listing-elem { width: 13rem; }
 }

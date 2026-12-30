@@ -1,6 +1,6 @@
 /*----------Style---------*/
 /*----------Global---------*/
-:root{
+:root {
 	/* Colours */
 	--transpblack: #000000C0;
 	--transpwhite: #FFFFFF80;
@@ -26,15 +26,15 @@
 	--curve-overshoot: cubic-bezier(0.68, -0.6, 0.32, 1.6);
 }
 
-*{
+* {
 	font-family: ddin;
 	box-sizing: border-box;		/* Takes the border and padding into consideration when computing size */
 }
 
-html{font-size: 18px;}			/* 1rem = 18px */
-main{padding: 0px;}
+html { font-size: 18px; }			/* 1rem = 18px */
+main { padding: 0px; }
 
-body{
+body {
 	background-image: linear-gradient(var(--bg1), var(--bg2));
 	background-repeat: no-repeat;
 	background-size: contain;
@@ -45,20 +45,20 @@ body{
 
 
 /*----------Headers---------*/
-h1, h2, h3, h4, h5{
+h1, h2, h3, h4, h5 {
 	color: var(--cyan);
 	margin: 0px;
 }
 
-h1{font-size: 3.5rem;} 																		/* Large titles */
-h2{font-size: 3rem;	text-decoration-line: underline; text-decoration-color: var(--cyan);}	/* Abstracts */
-h3{font-size: 2rem;}																		/* Article sections */
-h4{font-size: 1.5rem;} 																		/* Smaller stuff */
-h5{font-size: 2rem; font-family: Bytesized; color: white;}								   /* Reserved for captions*/
+h1 { font-size: 3.5rem; } 																		/* Large titles */
+h2 { font-size: 3rem;	text-decoration-line: underline; text-decoration-color: var(--cyan); }	/* Abstracts */
+h3 { font-size: 2rem; }																		/* Article sections */
+h4 { font-size: 1.5rem; } 																		/* Smaller stuff */
+h5 { font-size: 2rem; font-family: Bytesized; color: white; }								   /* Reserved for captions*/
 
 
 /*----------Text and Images---------*/
-p, i, em, figcaption, li, code{
+p, i, em, figcaption, li, code {
 	margin: 0px;
 	font-size: 1rem;
 	margin-bottom: 20px;
@@ -67,97 +67,97 @@ p, i, em, figcaption, li, code{
 	font-family: Gidole;
 }
 
-figcaption{
+figcaption {
 	font-size: 0.75rem;
 	padding-bottom: 1rem;
 	text-align: center;
 }
 
-i, em{color: var(--cyan);}
-code{font-family: RobotoCondensed;}
-img, figure{margin: auto;}
-figure, video{width: 100%;}
+i, em { color: var(--cyan); }
+code { font-family: RobotoCondensed; }
+img, figure { margin: auto; }
+figure, video { width: 100%; }
 
 
 /*----------Links---------*/
-a:link{
+a:link {
 	color: var(--cyan2);
 	border-color: #000000;
 	transition: background-color 0.5s ease-in-out, border-color 0.3s ease-in-out;
 	font-family: DDIN;
 }
 
-a:hover{
+a:hover {
 	background-color: #81818140;
 	border: 2px dashed var(--cyandark);
 	margin: -2px;
 }
 
-a:visited{color: var(--visited);}
-a:active{color: blue;}
+a:visited { color: var(--visited); }
+a:active { color: blue; }
 
-.nothover:hover{				/* For links that shouldn't be highlighted */
+.nothover:hover {				/* For links that shouldn't be highlighted */
 	border: 0px none;
 	margin: 0px;
 	background-color: transparent;
 	color: transparent;
 }
 
-.notvisited:visited{color: var(--cyan2);}	/* For links that should not be highlighted when visited */
+.notvisited:visited { color: var(--cyan2); }	/* For links that should not be highlighted when visited */
 
 
 /*----------Tables---------*/
-table{
+table {
 	color: white;
 	border-spacing: 0px;
 }
 
-td{padding: 10px;}
-th{font-size: 1.05rem;}
+td { padding: 10px; }
+th { font-size: 1.05rem; }
 
-.row-a{background-color: black;}
-.row-b{background-color: var(--grey);}
+.row-a { background-color: black; }
+.row-b { background-color: var(--grey); }
 
 
 /*----------Lists---------*/
-ul{list-style-type: square;}
-li{margin-bottom: auto;}
+ul { list-style-type: square; }
+li { margin-bottom: auto; }
 
 
 /*----------Fonts---------*/
-@font-face{font-family: Bytesized; src: url("/assets/font/Bytesized.ttf");}
-@font-face{font-family: Gidole; src: url("/assets/font/Gidole.ttf");}
-@font-face{font-family: Mussels; src: url("/assets/font/Mussels.otf");}
-@font-face{font-family: VGA; src: url("/assets/font/PerfectVGA437.ttf");}
-@font-face{font-family: Roboto; src: url("/assets/font/Roboto.ttf");}
-@font-face{font-family: RobotoCondensed; src: url("/assets/font/RobotoCondensed.ttf");}
-@font-face{font-family: RobotoCondensedIt; src: url("/assets/font/RobotoCondensedIt.ttf");}
-@font-face{font-family: Supply; src: url("/assets/font/Supply.otf");}
-@font-face{font-family: DDIN; src: url("/assets/font/D-DIN.ttf");}
-@font-face{font-family: DDINBold; src: url("/assets/font/D-DINBold.ttf");}
-@font-face{font-family: UAVOSD; src: url("/assets/font/UAVOSD.ttf");}
+@font-face { font-family: Bytesized; src: url("/assets/font/Bytesized.ttf"); }
+@font-face { font-family: Gidole; src: url("/assets/font/Gidole.ttf"); }
+@font-face { font-family: Mussels; src: url("/assets/font/Mussels.otf"); }
+@font-face { font-family: VGA; src: url("/assets/font/PerfectVGA437.ttf"); }
+@font-face { font-family: Roboto; src: url("/assets/font/Roboto.ttf"); }
+@font-face { font-family: RobotoCondensed; src: url("/assets/font/RobotoCondensed.ttf"); }
+@font-face { font-family: RobotoCondensedIt; src: url("/assets/font/RobotoCondensedIt.ttf"); }
+@font-face { font-family: Supply; src: url("/assets/font/Supply.otf"); }
+@font-face { font-family: DDIN; src: url("/assets/font/D-DIN.ttf"); }
+@font-face { font-family: DDINBold; src: url("/assets/font/D-DINBold.ttf"); }
+@font-face { font-family: UAVOSD; src: url("/assets/font/UAVOSD.ttf"); }
 
-.font-bytesized{font-family: Bytesized;}
-.font-fp{font-family: FreePixel;}
-.font-vga{font-family: VGA;}
-.font-DDIN{font-family: DDIN;}
-.font-DDINBold{font-family: DDINBold;}
+.font-bytesized { font-family: Bytesized; }
+.font-fp { font-family: FreePixel; }
+.font-vga { font-family: VGA; }
+.font-DDIN { font-family: DDIN; }
+.font-DDINBold { font-family: DDINBold; }
 
 
 /*----------Tags---------*/
-.tag-c{
+.tag-c {
 	border: 3px solid var(--cyan);
 	width: 100%;
 	margin: 0.15rem;
 }
 
-.tag-img{
+.tag-img {
 	background-color: var(--cyan);
 	margin: 0px;
 	width: 2.5rem;
 }
 
-.tag-txt{
+.tag-txt {
 	background-color: var(--grey);
 	color: white;
 	margin: 0px 2px 0px 2px;
@@ -170,9 +170,9 @@ li{margin-bottom: auto;}
 
 
 /*----------Common components---------*/
-.title{width: var(--titlewidth);}
+.title { width: var(--titlewidth); }
 
-.title-c{
+.title-c {
 	margin-top: 1rem;
 	padding: 1rem;
 	background-color: white;
@@ -182,7 +182,7 @@ li{margin-bottom: auto;}
 	animation: expandTitle 0.75s var(--curve-expo) forwards, titleOverflow 1s forwards;
 }
 
-.title-back{
+.title-back {
 	position:absolute;
 	top: 0px;
 	left: 0px;
@@ -197,34 +197,34 @@ li{margin-bottom: auto;}
 	background-repeat: no-repeat;
 }
 
-.content-c{
+.content-c {
 	width: var(--bodywidth);
 	background-color: black;
 	margin: auto;
 	overflow: hidden;			/* Required to avoid top/bottom margin collapsing*/
 }
 
-.content{margin: 40px;}
+.content { margin: 40px; }
 
-.abstract{
+.abstract {
 	width: var(--bodywidth);
 	position: relative;
 	margin-top: 3rem;
 	background-color: black;
 }
 
-.abstract-txt{margin: 2rem;}
-.endsig{width: 2.5rem;}
+.abstract-txt { margin: 2rem; }
+.endsig { width: 2.5rem; }
 
 /* For framed photos */
-.framed-photo-borders{
+.framed-photo-borders {
 	background-color: white;
 	aspect-ratio: 6/7;
 	box-shadow: 0rem 0rem 2rem rgba(0, 0, 0, 0.5);
 	border: 1px solid white;		/* This is required because of CSS margin collapsing. If not pressent, the childs margin will apply to this div */
 }
 
-.framed-photo{
+.framed-photo {
 	margin-top: 8%;
 	aspect-ratio: 1/1;
 	width: 85%;
@@ -238,20 +238,20 @@ li{margin-bottom: auto;}
 /*----------Responsive Design---------*/
 /*----------Medium---------*/
 @media screen and (max-width: 768px) {
-	:root{	
+	:root {	
 		--navbarwidth: 97vw;
 		--bodywidth: 95vw;
 		--titlewidth: 95vw;
 		--footerwidth: 95vw;
 	}
-	html{font-size: 16px;}
+	html { font-size: 16px; }
 
-	.img-caption{flex-wrap: wrap;}
+	.img-caption { flex-wrap: wrap; }
 }
 
 /*----------Small---------*/
 @media screen and (max-width: 640px) {
-	html{font-size: 12px;}
-	.content{margin: 20px;}
-	.img-responsive{width: 100%;}				/* Makes the image take up the whole width once the viewport is small enough*/
+	html { font-size: 12px; }
+	.content { margin: 20px; }
+	.img-responsive { width: 100%; }				/* Makes the image take up the whole width once the viewport is small enough*/
 }

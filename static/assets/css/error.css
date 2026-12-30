@@ -1,5 +1,5 @@
 /*----------Errors---------*/
-body{
+body {
 	background-image: url("/assets/img/bgs/bg.gif");
 	background-color: #071511;
 	background-repeat: no-repeat;
@@ -9,23 +9,23 @@ body{
     overflow: hidden;
 }
 
-main{
+main {
     width:100vw;
     height:100vh;
     flex-direction: column;
     display: flex;
 }
 
-.main-box{height: 100vh;}
-.reinier{display: block;}
+.main-box { height: 100vh; }
+.reinier { display: block; }
 
-.textbox{
+.textbox {
     border-left: 3px solid var(--cyan);
     padding: 20px;
     margin: 20px;
 }
 
-.bg-noise{
+.bg-noise {
 	background-repeat: repeat;
     position: fixed;
     width: 100vw;
@@ -37,15 +37,15 @@ main{
 
 /*----------Responsive Design---------*/
 /*----------Medium---------*/
-@media screen and (max-width: 768px){
-    .main-box{
+@media screen and (max-width: 768px) {
+    .main-box {
         display: block; 
         height: fit-content; 
         margin:auto;
     }
 
-    .reinier{margin: auto;}
-    .textbox{
+    .reinier { margin: auto; }
+    .textbox {
         height: 40vh;
         display: block;
         border-left: none;
