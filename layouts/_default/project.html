@@ -15,7 +15,7 @@
                 <img class="showcase-arrow" src="/assets/img/icons/arrows-back.svg">
                 <div class="showcase-txt-c">
                     <div class="showcase-txt flex">
-                        <h1 class="text-3xl">{{ .Params.Title }}</h1>
+                        <h1 class="text-3xl">{{ .Title }}</h1>
                         <i class="text-xl">{{ .Params.Datestr }}</i>
                         <p class="showcase-desc">{{ .Params.Abstract}}</p>
                         <div class="showcase-tags flex">
@@ -38,7 +38,7 @@
         
         <section class="content-c">
             <div class="content">
-                <h1>{{ .Params.Title }}</h1>
+                <h1>{{ .Title }}</h1>
                 {{ .Content }}
             </div>
         </section>
