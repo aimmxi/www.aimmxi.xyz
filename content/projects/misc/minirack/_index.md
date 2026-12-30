@@ -34,8 +34,8 @@ The interior is a bit wider than 254mm (10 inches) to allow for some play and ac
 ### Bill of Materials
 Al usual, the BoM only takes into consideration the materials and not the tools. If a component has to be bought in bulk, that bulk's price is noted:
 
-<table class="mx-auto text-md">
-    <tr class="text-xl row-b">
+<table class="mx-auto text-md mb-20">
+    <tr class="table-header text-xl">
         <th class="bom-header">Item</th>
         <th class="bom-header">Qty.</th>
         <th class="bom-header">Price/Unit (EUR)</th>
@@ -84,6 +84,7 @@ Al usual, the BoM only takes into consideration the materials and not the tools.
         <td class="bom-total">76,58</td>
     </tr>
 </table>
+
 
 As usual, you could possibly get some better deals at your local hardware store. If you are building something like this, I encourage you to investigate hardware stores in your area. The materials I have used are all of-the-shelf except, perhaps, the rack rails which are a bit more hard to come by.
 

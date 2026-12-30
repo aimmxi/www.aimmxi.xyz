@@ -46,7 +46,7 @@ The board will have a power on switch that will feed 5V to the Arduino from a 3.
 The following bill of materials corresponds to all the components that are required to build this project from scratch. It excludes tools and assumes that no materials are readily available and everything has to be bought. If a certain component is not available as a single unit and has to be bought in a pack, the price of the whole pack is used.
 
 <table class="mx-auto text-md mb-20">
-    <tr class="text-xl row-b">
+    <tr class="table-header text-xl">
         <th class="bom-header">Item</th>
         <th class="bom-header">Qty.</th>
         <th class="bom-header">Price/Unit (EUR)</th>

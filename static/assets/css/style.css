@@ -6,6 +6,7 @@
     --transpwhite: #FFFFFF80;
     --grey: #202020;
     --greyshade: #2e2e2e80;
+    --greyshade2: #20202080;
     --cyan: #0ef3ad;
     --cyan2: #07d5af;
     --cyandark: #046e6b;
@@ -108,15 +109,28 @@ a:active    { color: blue; }
 
 /*----------Tables---------*/
 table {
-    color: white;
     border-spacing: 0px;
+    border: 3px solid var(--cyan);
 }
 
-td      { padding: 10px; }
-th      { font-size: 1.05rem; }
+th { 
+    color: black;
+    font-size: 1.5rem; 
+}
 
-.row-a  { background-color: black; }
-.row-b  { background-color: var(--grey); }
+td { 
+    color: white;
+    padding: 10px; 
+}
+
+.table-header {
+    margin: 1rem;
+    border: 3px solid var(--cyan);
+    background-color: var(--cyan);
+}
+
+.row-a  { background-color: var(--greyshade); }
+.row-b  { background-color: var(--greyshade2); }
 
 
 /*----------Lists---------*/
@@ -153,7 +167,7 @@ li { margin-bottom: auto; }
 }
 
 .tag-txt {
-    background-color: var(--grey);
+    background-color: var(--greyshade);
     color: white;
     margin: 0px 2px 0px 2px;
     font-family: Bytesized;

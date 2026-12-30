@@ -32,8 +32,8 @@ Aside from making it small, I wanted to make it more than a regular CRT TV set w
 
 ### Bill of Materials
 
-<table class="mx-auto text-md">
-       <tr class="text-xl row-b">
+<table class="mx-auto text-md mb-20">
+       <tr class="table-header text-xl">
               <th class="bom-header">Item</th>
               <th class="bom-header">Qty.</th>
               <th class="bom-header">Price/Unit (EUR)</th>
@@ -57,7 +57,7 @@ Aside from making it small, I wanted to make it more than a regular CRT TV set w
               <td class="bom-ppu">1,21</td>
               <td class="bom-total">1,21</td>
        </tr>
-       <tr class="row-a">
+       <tr class="row-b">
               <td class="bom-item"><a href="https://aliexpress.com/item/1005006881432519.html">Toggle switch (10 Units, ON ON)</a></td>
               <td class="bom-qty">1</td>
               <td class="bom-ppu">2,67</td>
