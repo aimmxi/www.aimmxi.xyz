@@ -1,89 +1,89 @@
 /*----------Listings---------*/
 .listing-main {
-	width: var(--bodywidth);
-	background-color: var(--greyshade);
-	backdrop-filter: blur(10px);
-	margin-top: 2rem;
+    width: var(--bodywidth);
+    background-color: var(--greyshade);
+    backdrop-filter: blur(10px);
+    margin-top: 2rem;
 }
 
 .listing-elem {
-	margin-top: 10px;
-	background-color: black;
+    margin-top: 10px;
+    background-color: black;
 }
 
 .listing-img-c {
-	background-color: var(--grey);
-	width: 8rem;
+    background-color: var(--grey);
+    width: 8rem;
 }
 
 .listing-img {
-	width: 100%;
-	height: 100%;
-	border-right: 3px solid var(--cyan);
-	object-fit: cover;
-	margin: 0;
+    width: 100%;
+    height: 100%;
+    border-right: 3px solid var(--cyan);
+    object-fit: cover;
+    margin: 0;
 }
 
 .listing-txt-c {
-	margin: 1rem;
-	width: 70%;
+    margin: 1rem;
+    width: 70%;
 }
 
 .listing-txt { margin: 15px 0px 0px 0px; }
 
 .listing-view {
-	height: auto;
-	background-color: var(--cyan);
-	width: 150px;
+    height: auto;
+    background-color: var(--cyan);
+    width: 150px;
 }
 
-.listing-desc { margin: auto 0px auto 0px; }
+.listing-desc   { margin: auto 0px auto 0px; }
 .view-link:link { color: black; }
 
 .tag-view {
-	margin: 0px 10px 0px auto;
+    margin: 0px 10px 0px auto;
     flex-direction: column;
-	min-width: 9rem;
+    min-width: 9rem;
 }
 
 /*----------Responsive Design---------*/
 /*----------Large---------*/
 @media screen and (max-width: 1024px) {
-	.listing-main {
-		display: flex;
-		justify-content: center;
-		flex-wrap: wrap;
-	}
+    .listing-main {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
 
-	.listing-elem {
-		flex-direction: column;
-		margin: 0.5rem;
-		width: 15rem;
-		height: 37.5rem;
-	}
+    .listing-elem {
+        flex-direction: column;
+        margin: 0.5rem;
+        width: 15rem;
+        height: 37.5rem;
+    }
 
-	.listing-txt-c {
-		width: auto;
-		height: 100%;
-		margin: 1rem;
-	}
-	
-	.listing-img-c { width: 100%; }
-	
-	.listing-img {
-		border-right: none;
-		border-bottom: 3px solid var(--cyan);
-	}
+    .listing-txt-c {
+        width: auto;
+        height: 100%;
+        margin: 1rem;
+    }
+    
+    .listing-img-c { width: 100%; }
+    
+    .listing-img {
+        border-right: none;
+        border-bottom: 3px solid var(--cyan);
+    }
 
-	.listing-view {
-		width: auto; 
-		padding: 0.5rem;
-	}
+    .listing-view {
+        width: auto; 
+        padding: 0.5rem;
+    }
 
-	.tag-view { margin: 0.5rem 1.25rem 0.5rem 1.25rem; }
+    .tag-view { margin: 0.5rem 1.25rem 0.5rem 1.25rem; }
 }
 
 /*----------Small---------*/
 @media screen and (max-width: 640px) {
-	.listing-elem { width: 13rem; }
+    .listing-elem { width: 13rem; }
 }

@@ -16,7 +16,7 @@ For clarification, this article mainly discusses Window Managers and the ecosyst
 
 ### What even is a Window Manager?
 If you come from a Microsoft or Apple ecosystem you will most likely not be familiar with what a Window Manager is and what purpose it serves, but if you have ever done some research into  into customization, time optimization or computers in general you might know that GNU/Linux is an alternative operating system to Windows or macOS that is used commonly in servers, academia and by some power users.
-					
+
 GNU/Linux is an open source operating system with a set of utilities the community is free to modify. It is very customizable because lots of developers around the globe have made lots of software for it. Unlike Windows or macOS, you are not limited by the default desktop environment or graphical shell, you can pick the one you like the most, as there are several choices according to your liking (As a matter of fact, there is no such thing as default desktop environment for all GNU/Linux distributions).
 
 We can classify such "graphical shells" in two large categories, Desktop Environments or Window Managers (DE and WM respectively from now on): 

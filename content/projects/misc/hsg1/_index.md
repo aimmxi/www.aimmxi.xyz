@@ -46,84 +46,84 @@ The board will have a power on switch that will feed 5V to the Arduino from a 3.
 The following bill of materials corresponds to all the components that are required to build this project from scratch. It excludes tools and assumes that no materials are readily available and everything has to be bought. If a certain component is not available as a single unit and has to be bought in a pack, the price of the whole pack is used.
 
 <table class="mx-auto text-md mb-20">
-	<tr class="text-xl row-b">
-		<th class="bom-header">Item</th>
-		<th class="bom-header">Qty.</th>
-		<th class="bom-header">Price/Unit (EUR)</th>
-		<th class="bom-header">Total</th>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005007066680464.html">Arduino Nano (1 Unit, USB-C)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">3,46</td>
-		<td class="bom-total">3,46</td>
-	</tr>
-	<tr class="row-b">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005006100148769.html">120x80mm Perfboard (1 Unit)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">4,48</td>
-		<td class="bom-total">4,48</td>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005005647760458.html">T6845-C (1 Unit, USB-C)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">1,21</td>
-		<td class="bom-total">1,21</td>
-	</tr>
-	<tr class="row-b">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005007389897164.html">HD44780 LCD Screen (1 Unit)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">2,78</td>
-		<td class="bom-total">2,78</td>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005005855156717.html">MAX7219 8x8 LED Matrix (1 Unit)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">1,82</td>
-		<td class="bom-total">1,82</td>
-	</tr>
-	<tr class="row-b">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005005845072975.html">SMD Switches (20 Units)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">1,00</td>
-		<td class="bom-total">1,00</td>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005006881432519.html">Toggle switch (10 Units, ON ON)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">2,67</td>
-		<td class="bom-total">2,67</td>
-	</tr>
-	<tr class="row-b">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005007714306585.html">Resistor kit (300 Units)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">3,70</td>
-		<td class="bom-total">3,70</td>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://www.aliexpress.com/item/1005006925463408.html">M3 Bolt and nut set (480 Units)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">6,92</td>
-		<td class="bom-total">6,92</td>
-	</tr>
-	<tr class="row-b">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005004336218242.html">24/26 AWG solid core wire (5m)</a></td>
-		<td class="bom-qty">4</td>
-		<td class="bom-ppu">2,11</td>
-		<td class="bom-total">8,44</td>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005008149761394.html">18650 3.7V 3500mAh battery (2 Units)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">10,38</td>
-		<td class="bom-total">10,38</td>
-	</tr>
-	<tr class="row-b">
-		<td></td>
-		<td></td>
-		<td class="bom-ppu">Total:</td>
-		<td class="bom-total">46,86</td>
-	</tr>
+    <tr class="text-xl row-b">
+        <th class="bom-header">Item</th>
+        <th class="bom-header">Qty.</th>
+        <th class="bom-header">Price/Unit (EUR)</th>
+        <th class="bom-header">Total</th>
+    </tr>
+    <tr class="row-a">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005007066680464.html">Arduino Nano (1 Unit, USB-C)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">3,46</td>
+        <td class="bom-total">3,46</td>
+    </tr>
+    <tr class="row-b">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005006100148769.html">120x80mm Perfboard (1 Unit)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">4,48</td>
+        <td class="bom-total">4,48</td>
+    </tr>
+    <tr class="row-a">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005005647760458.html">T6845-C (1 Unit, USB-C)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">1,21</td>
+        <td class="bom-total">1,21</td>
+    </tr>
+    <tr class="row-b">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005007389897164.html">HD44780 LCD Screen (1 Unit)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">2,78</td>
+        <td class="bom-total">2,78</td>
+    </tr>
+    <tr class="row-a">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005005855156717.html">MAX7219 8x8 LED Matrix (1 Unit)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">1,82</td>
+        <td class="bom-total">1,82</td>
+    </tr>
+    <tr class="row-b">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005005845072975.html">SMD Switches (20 Units)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">1,00</td>
+        <td class="bom-total">1,00</td>
+    </tr>
+    <tr class="row-a">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005006881432519.html">Toggle switch (10 Units, ON ON)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">2,67</td>
+        <td class="bom-total">2,67</td>
+    </tr>
+    <tr class="row-b">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005007714306585.html">Resistor kit (300 Units)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">3,70</td>
+        <td class="bom-total">3,70</td>
+    </tr>
+    <tr class="row-a">
+        <td class="bom-item"><a href="https://www.aliexpress.com/item/1005006925463408.html">M3 Bolt and nut set (480 Units)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">6,92</td>
+        <td class="bom-total">6,92</td>
+    </tr>
+    <tr class="row-b">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005004336218242.html">24/26 AWG solid core wire (5m)</a></td>
+        <td class="bom-qty">4</td>
+        <td class="bom-ppu">2,11</td>
+        <td class="bom-total">8,44</td>
+    </tr>
+    <tr class="row-a">
+        <td class="bom-item"><a href="https://aliexpress.com/item/1005008149761394.html">18650 3.7V 3500mAh battery (2 Units)</a></td>
+        <td class="bom-qty">1</td>
+        <td class="bom-ppu">10,38</td>
+        <td class="bom-total">10,38</td>
+    </tr>
+    <tr class="row-b">
+        <td></td>
+        <td></td>
+        <td class="bom-ppu">Total:</td>
+        <td class="bom-total">46,86</td>
+    </tr>
 </table>
 
 
@@ -154,8 +154,8 @@ The model has 4 tabs on the sides to mount the PCB and a cylinder shaped protrus
 I did not get the supports completely correct (A common trend among my 3D prints) and had some overhang at the top of the case. I dremeled it down as well as some Z-Wobble on the backside.
 
 {{< img-container 
-	img1="case1.jpg" 
-	img2="case2.jpg" >}}
+    img1="case1.jpg" 
+    img2="case2.jpg" >}}
 
 #### Wiring
 As part of a design choice, I wanted to keep the wires and main components exposed. To make the project more aesthetically pleasing, I opted to route the cables using 90 degree bends (Inspired by [albin.jd's](https://www.instagram.com/albin.jd/) work). This is possible because the wires are solid core and can be easily straightened and bent with a pair of needlenose pliers.
@@ -184,7 +184,7 @@ My sister was eager to help me with the final touches and drew a few sketches of
 ### Results
 With all the parts put together and screwed to the case, the final result looks as follows:
 
-{{< img-container img1="final1.jpg"	img2="final2.jpg" >}}
+{{< img-container img1="final1.jpg"    img2="final2.jpg" >}}
 
 
 {{< video-container video="demo.webm" atr="w-md img-responsive" >}}

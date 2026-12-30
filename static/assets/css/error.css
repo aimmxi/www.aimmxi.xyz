@@ -1,11 +1,11 @@
 /*----------Errors---------*/
 body {
-	background-image: url("/assets/img/bgs/bg.gif");
-	background-color: #071511;
-	background-repeat: no-repeat;
-	background-size: cover;
-	background-attachment:fixed;
-	background-position: center;
+    background-image: url("/assets/img/bgs/bg.gif");
+    background-color: #071511;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:fixed;
+    background-position: center;
     overflow: hidden;
 }
 
@@ -16,8 +16,8 @@ main {
     display: flex;
 }
 
-.main-box { height: 100vh; }
-.reinier { display: block; }
+.main-box   { height: 100vh; }
+.reinier    { display: block; }
 
 .textbox {
     border-left: 3px solid var(--cyan);
@@ -26,7 +26,7 @@ main {
 }
 
 .bg-noise {
-	background-repeat: repeat;
+    background-repeat: repeat;
     position: fixed;
     width: 100vw;
     height: 100vh;

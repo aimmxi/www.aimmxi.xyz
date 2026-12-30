@@ -34,7 +34,6 @@ The main goal of my homelab is to host various lightweight web apps and some mis
 There is heaps of services that can be hosted on simple hardware. If you are getting into homelabbing you might want to consider checking out [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted), a huge list of useful hosteable services.
 
 As for the constraints, it has to be as power efficient as possible, as quiet as possible and have hardware decoding on at least one of the machines. The rack will be located in my bedroom, so it has to look tidy and blend in with the rest of the furniture, and of course, all the components must fit on a 10" rack.
-			
 
 ### Hardware
 Once you know the services you want to host, picking hardware is the next part of the process. It is important to choose hardware according to your constraints, because once you have a certain piece of hardware, it is not as easy to modify as software is. 
@@ -59,9 +58,9 @@ Unlike on the other machines, I did not go the full passive cooling route with t
 
 #### Raspberry Pi 4 4GB
 A robust and balanced SBC with great software support by the Raspberry Pi Foundation.
-				
+
 It is not the mightiest machine out there, but it will primarily be used to run a couple of light services like Nginx and some internet facing services. Since it will be exposed to the internet, it is more important to have proper software support and updates than being fast, so a Raspberry Pi was bound to fill this gap as no other vendor provides such support.
-			
+
 This machine is equipped with a Broadcom BCM2711 with 4 Cortex-A72 cores and 4 GB of LPDDR4 RAM. The use case of this machine allows for a passive thermal cooling solution; it will not require a fan for it's intended load.
 
 {{< img-container img1="./rpi4.jpg" atr1="w-2xs img-responsive" >}}
@@ -79,9 +78,9 @@ On a classic server setup all services are running on top of the operating syste
 When computing power got cheaper, system administrators started virtualizing their servers, running the operating system in a _virtual machine (VM)_ inside of the server. The server would have multiple VMs with services running inside of them. This approach mitigates the previous problems by making each service run in its own isolated environment. If one service or VM misbehaves, the others will not be affected. However, this imposes another limitation: for large scale operations (Or operations that are power constrained or resource limited) it is a suboptimal approach, as a lot of resources are wasted per VM. Virtualization adds overhead and a full standalone operating system is running alongside each service. When you get 20 or 30 VMs running in a server, with 20 or 30 instances of Debian, things get slow and RAM gets clogged.
 
 _Docker_ offers the best of both worlds and is used alongside other bleeding edge technology in large scale datacenters. On Docker you can run services on "containers" which are standalone bundles that contain a minimal Linux image, libraries and the service that you want to run. It does not use traditional virtualization and has its own custom engine to run the containers, so it is much more resource efficient than using VMs.
-			
+
 Another great selling point of Docker is that it makes service deployment much easier; it has simple commands to download, manage and launch services. Traditionally you would download the service from your distribution's repositories and configure it manually by editing some non standard .conf file. This is hugely time consuming and often requires extensive manual reading to get all the config right. With docker, you can download images from huge repositories, like [hub.docker.com](https://hub.docker.com/), that are preconfigured and almost ready to run. You only tweak the essentials and you are all set.
-			
+
 At a slightly larger scale, it is common to have multiple containers running on the same machine. On a regular Docker setup, to launch a container a long command has to be run manually in the shell or in a script. This does not scale well considering a regular machine can handle up to tens containers and some services may have lots of dependencies. Docker Compose is a separate tool that allows to define a list of containers, configs, network settings and dependencies inside of a YAML file and manage all container in a much more organized and centralized way. This is a simple example of what is known as Infrastructure as Code and will make container management much easier, as Compose integrates interaction with both single and multiple containers.
 
 As a rule of thumb, all machines in my homelab will be running some sort of Linux based (Preferably Debian-like) OS, with Docker and Compose to manage containers and some custom scripts mixed with Cron for housekeeping tasks.
@@ -111,12 +110,11 @@ It is probably the most uneventful part of the build. A simple unfused 19" rack 
     img1="./pdu.jpg" cap1="19\" Monolyth PDU."  atr1="w-md img-responsive"
     img2="./pdu-adapter.jpg" cap2="Custom adapter." atr2="w-md img-responsive" >}}
 
-			
 I would like to add an UPS in the future but it is not currently a priority. I do not mind some downtime caused by outages as pretty much everything else that will use the services in the rack will also be off.
 
 ### Conclusion
 The rack looks really clean and blends really well with the rest of the bedroom. Managing everything on it is a breeze and the patch cables on the front of the rack make it really easy to troubleshoot any network related issues and plug in new devices without having to deal with messy cables. The network was tested with Iperf3 and it performs as expected. The uptime so far has been flawless, with the only exception being planned shutdowns to modify or move some rack appliances.
-			
+
 {{< img-container 
     img1="./final1.jpg"
     img2="./final2.jpg" >}}

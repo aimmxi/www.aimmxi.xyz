@@ -22,7 +22,7 @@ This website, as simple as it may look, has gone through many iterations through
 The concept of websites has always been very appealing to me and when I learnt about HTML and CSS I started to think how a website for my own ideas would look like. At first I had very novel ideas on how to build a website, despite having visited a fair amount of them with varying styles. I made an arcaic looking one for an assignment (circa early 2019) that looked like this:
 
 {{< img-container img1="./w1.png" atr1="w-md" >}}
-			
+
 At this point I had no design principles, ideas or objectives set for what the website should look like or even serve, so it was a mess. I was ok with the way it looked at the time, but it was for a simple web programming/managing course and I had no purpose for it, so it sat in the back of my mind (and hard drive) for a bunch more years.
 
 As time went by, a lot of things changed, and I started developing other hobbies. At some point I decided that I wanted to archive and publish the things that I made, but social media was rather simple and restrictive in terms of what could be expressed. I was thinking more of a blog than anything else.

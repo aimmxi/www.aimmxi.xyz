@@ -16,8 +16,8 @@ There is something about vintage tech that fascinates people, including myself. 
 It was a different era and it is quite hard to put the finger exactly on what is so captivating about it. However, one of the most appealing characteristics of old tech is for sure it's aesthetic. Despite everything being minimalistic, square, beige or otherwise boring, it stands out and has character without being flashy.
 
 {{< img-container 
-	img1="amiga.jpg" cap1="<a href='https://www.theoldcomputer.com/roms/index.php?folder=Commodore/Amiga/ROMs/Kickstart'>Commodore Amiga</a>" atr1="w-md img-responsive"
-	img2="ferguson.jpg" cap2="<a href='https://www.reddit.com/r/crtgaming/comments/10tprn6/1980s_smart_tv/'>Ferguson TX Movie Star</a>" atr2="w-md img-responsive" >}}
+       img1="amiga.jpg" cap1="<a href='https://www.theoldcomputer.com/roms/index.php?folder=Commodore/Amiga/ROMs/Kickstart'>Commodore Amiga</a>" atr1="w-md img-responsive"
+       img2="ferguson.jpg" cap2="<a href='https://www.reddit.com/r/crtgaming/comments/10tprn6/1980s_smart_tv/'>Ferguson TX Movie Star</a>" atr2="w-md img-responsive" >}}
 
 A particularly quirky design is that of Cathode Ray Tube displays, also known as CRTs. These types of displays were pretty much the rule and state of the art up until the year 2000 and, for many, are an icon of the retro theme.
 
@@ -33,60 +33,60 @@ Aside from making it small, I wanted to make it more than a regular CRT TV set w
 ### Bill of Materials
 
 <table class="mx-auto text-md">
-	<tr class="text-xl row-b">
-		<th class="bom-header">Item</th>
-		<th class="bom-header">Qty.</th>
-		<th class="bom-header">Price/Unit (EUR)</th>
-		<th class="bom-header">Total</th>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005007982832720.html">Raspberry Pi Zero 2W + GPIO pin headers</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">26,28</td>
-		<td class="bom-total">26,28</td>
-	</tr>
-	<tr class="row-b">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005005864182829.html">3.5 Touch sensitive LCD display</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">9,24</td>
-		<td class="bom-total">9,24</td>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005005647760458.html">T6845-C (1 Unit, USB-C)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">1,21</td>
-		<td class="bom-total">1,21</td>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005006881432519.html">Toggle switch (10 Units, ON ON)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">2,67</td>
-		<td class="bom-total">2,67</td>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://www.aliexpress.com/item/1005006925463408.html">M3 Bolt and nut set (480 Units)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">6,92</td>
-		<td class="bom-total">6,92</td>
-	</tr>
-	<tr class="row-b">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005004336218242.html">24/26 AWG solid core wire (5m)</a></td>
-		<td class="bom-qty">4</td>
-		<td class="bom-ppu">2,11</td>
-		<td class="bom-total">8,44</td>
-	</tr>
-	<tr class="row-a">
-		<td class="bom-item"><a href="https://aliexpress.com/item/1005008149761394.html">18650 3.7V 3500mAh battery (2 Units)</a></td>
-		<td class="bom-qty">1</td>
-		<td class="bom-ppu">10,38</td>
-		<td class="bom-total">10,38</td>
-	</tr>
-	<tr class="row-a">
-		<td></td>
-		<td></td>
-		<td class="bom-ppu">Total:</td>
-		<td class="bom-total">65,14</td>
-	</tr>
+       <tr class="text-xl row-b">
+              <th class="bom-header">Item</th>
+              <th class="bom-header">Qty.</th>
+              <th class="bom-header">Price/Unit (EUR)</th>
+              <th class="bom-header">Total</th>
+       </tr>
+       <tr class="row-a">
+              <td class="bom-item"><a href="https://aliexpress.com/item/1005007982832720.html">Raspberry Pi Zero 2W + GPIO pin headers</a></td>
+              <td class="bom-qty">1</td>
+              <td class="bom-ppu">26,28</td>
+              <td class="bom-total">26,28</td>
+       </tr>
+       <tr class="row-b">
+              <td class="bom-item"><a href="https://aliexpress.com/item/1005005864182829.html">3.5 Touch sensitive LCD display</a></td>
+              <td class="bom-qty">1</td>
+              <td class="bom-ppu">9,24</td>
+              <td class="bom-total">9,24</td>
+       </tr>
+       <tr class="row-a">
+              <td class="bom-item"><a href="https://aliexpress.com/item/1005005647760458.html">T6845-C (1 Unit, USB-C)</a></td>
+              <td class="bom-qty">1</td>
+              <td class="bom-ppu">1,21</td>
+              <td class="bom-total">1,21</td>
+       </tr>
+       <tr class="row-a">
+              <td class="bom-item"><a href="https://aliexpress.com/item/1005006881432519.html">Toggle switch (10 Units, ON ON)</a></td>
+              <td class="bom-qty">1</td>
+              <td class="bom-ppu">2,67</td>
+              <td class="bom-total">2,67</td>
+       </tr>
+       <tr class="row-a">
+              <td class="bom-item"><a href="https://www.aliexpress.com/item/1005006925463408.html">M3 Bolt and nut set (480 Units)</a></td>
+              <td class="bom-qty">1</td>
+              <td class="bom-ppu">6,92</td>
+              <td class="bom-total">6,92</td>
+       </tr>
+       <tr class="row-b">
+              <td class="bom-item"><a href="https://aliexpress.com/item/1005004336218242.html">24/26 AWG solid core wire (5m)</a></td>
+              <td class="bom-qty">4</td>
+              <td class="bom-ppu">2,11</td>
+              <td class="bom-total">8,44</td>
+       </tr>
+       <tr class="row-a">
+              <td class="bom-item"><a href="https://aliexpress.com/item/1005008149761394.html">18650 3.7V 3500mAh battery (2 Units)</a></td>
+              <td class="bom-qty">1</td>
+              <td class="bom-ppu">10,38</td>
+              <td class="bom-total">10,38</td>
+       </tr>
+       <tr class="row-a">
+              <td></td>
+              <td></td>
+              <td class="bom-ppu">Total:</td>
+              <td class="bom-total">65,14</td>
+       </tr>
 </table>
 
 
@@ -123,8 +123,8 @@ With everything hooked together, I added a power switch and a potentiometer for 
 Here is the final result with xscreensaver running:
 
 {{< img-container 
-	img1="final1.jpg" atr1="w-md img-responsive"
-	img2="final2.jpg" atr2="w-md img-responsive" >}}
+       img1="final1.jpg" atr1="w-md img-responsive"
+       img2="final2.jpg" atr2="w-md img-responsive" >}}
 
 
 {{< video-container video="demo.webm" atr="w-md img-responsive" >}}

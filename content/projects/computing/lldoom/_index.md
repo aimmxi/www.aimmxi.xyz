@@ -20,7 +20,7 @@ We used it for quite a while and it became a joke amongst my group of friends. A
 Let me tell you about the game Lose/Lose. For the people that have never heard about it, Lose/Lose is a Space Invaders-like game with a simple premise: you lose in one sense or another no matter what you do. Not taking action implies getting killed by the aliens and therefore losing the game, but killing aliens results in another kind of punishment. Once the game is run, the player is put in a lose/lose situation.
 
 The original game, as stated on it's [official website](http://loselose.net/), proposes a deep philosophical question about the moral consequences of an action and actual lose/lose situations, however we are going to focus more on the punishment itself; in particular the _"It deletes files as a punishment"_ part that Lose/Lose does.
-			
+
 ### Boredom has consequences
 Back to university. We were pretty much done with the important classes and exams and summer was near. I do not remember all the details, but it was a boring day and we were in some non important lecture, not paying attention and discussing weird Linux facts. At some point Hannah Montana Linux came up and I showed my friends [Joel's stream](https://www.youtube.com/watch?v=nnzCvfwXRpk) about it. We took a peek at the highlights and had a good laugh, but they were specially interested by the end of the stream, where a Doom  mod called Lose/Lose Doom destroys the virtual machine. It all clicked together.
 
@@ -36,22 +36,22 @@ The implementation is rather simple: When killing an enemy, P_KillMobj() from "p
 ```
 static void P_KillMobj(mobj_t *source, mobj_t *target)
 {
-  	...
-	// aimmxi 05/2024: A random file gets deleted
-  	char path[200];
-  	remove_random(path);
-  	dsda_AddPlayerMessage(path,global_player);
-	...
+      ...
+    // aimmxi 05/2024: A random file gets deleted
+      char path[200];
+      remove_random(path);
+      dsda_AddPlayerMessage(path,global_player);
+    ...
 }
 ```
-			
+
 
 The remove_random() function is slightly more complicated. In a nutshell, a random starting directory from a predefined list ("/", "/usr/bin"...) and a maximum depth get picked. Starting from that directory, all of it's children are checked and another random directory gets picked and entered. This process is repeated until the maximum depth has been exceeded or there are no more directories to enter. Then, a random file from that directory is picked and deleted.
 
 The algorithm relies a lot on IO and is pretty slow if P_KillMobj gets called a lot, but it was meant as a joke more than anything else and I invested very little time into researching efficient and proper ways to do it. There is also a slight bias towards files located closer to the starting directories because of how the algorithm traverses through the filesystem, but for the use case of destroying a machine, this is actually quite beneficial as executables and other important files tend to be closer to root. It also relies on the Unix file hierarchy, so this is in no way compatible with Windows.
 
 I tested it on a sacrificial VM and it worked flawlessly. It was time to crush some actual VMs.
-			
+
 ### Results
 The weekend arrived and everything was set, we had finished all our exams and we were mostly free at this point. Part of our group of friends were non-local and were only with us during the academic year, so we organized barbecues before the holidays to have some fun time before they left.
 

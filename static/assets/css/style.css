@@ -1,122 +1,122 @@
 /*----------Style---------*/
 /*----------Global---------*/
 :root {
-	/* Colours */
-	--transpblack: #000000C0;
-	--transpwhite: #FFFFFF80;
-	--grey: #202020;
-	--greyshade: #2e2e2e80;
-	--cyan: #0ef3ad;
-	--cyan2: #07d5af;
-	--cyandark: #046e6b;
-	--cyansoft: #a4f8de;
-	--bg1: #101d1f;
-	--bg2: #14634f;
-	--visited: #06665c;
+    /* Colours */
+    --transpblack: #000000C0;
+    --transpwhite: #FFFFFF80;
+    --grey: #202020;
+    --greyshade: #2e2e2e80;
+    --cyan: #0ef3ad;
+    --cyan2: #07d5af;
+    --cyandark: #046e6b;
+    --cyansoft: #a4f8de;
+    --bg1: #101d1f;
+    --bg2: #14634f;
+    --visited: #06665c;
 
-	/* Sizes */
-	--navbarwidth: 80vw;
-	--titlewidth: 65vw;
-	--bodywidth: 85vw;
-	--footerwidth: 65vw;
+    /* Sizes */
+    --navbarwidth: 80vw;
+    --titlewidth: 65vw;
+    --bodywidth: 85vw;
+    --footerwidth: 65vw;
 
-	/* Curves */
-	--curve-quart: cubic-bezier(0.76, 0, 0.24, 1);
-	--curve-expo: cubic-bezier(0.87, 0, 0.13, 1);
-	--curve-overshoot: cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    /* Curves */
+    --curve-quart: cubic-bezier(0.76, 0, 0.24, 1);
+    --curve-expo: cubic-bezier(0.87, 0, 0.13, 1);
+    --curve-overshoot: cubic-bezier(0.68, -0.6, 0.32, 1.6);
 }
 
 * {
-	font-family: ddin;
-	box-sizing: border-box;		/* Takes the border and padding into consideration when computing size */
+    font-family: ddin;
+    box-sizing: border-box;        /* Takes the border and padding into consideration when computing size */
 }
 
-html { font-size: 18px; }			/* 1rem = 18px */
+html { font-size: 18px; }            /* 1rem = 18px */
 main { padding: 0px; }
 
 body {
-	background-image: linear-gradient(var(--bg1), var(--bg2));
-	background-repeat: no-repeat;
-	background-size: contain;
-	margin: 0px;
-	padding: 0px;
-	min-height: 100vh;
+    background-image: linear-gradient(var(--bg1), var(--bg2));
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin: 0px;
+    padding: 0px;
+    min-height: 100vh;
 }
 
 
 /*----------Headers---------*/
 h1, h2, h3, h4, h5 {
-	color: var(--cyan);
-	margin: 0px;
+    color: var(--cyan);
+    margin: 0px;
 }
 
-h1 { font-size: 3.5rem; } 																		/* Large titles */
-h2 { font-size: 3rem;	text-decoration-line: underline; text-decoration-color: var(--cyan); }	/* Abstracts */
-h3 { font-size: 2rem; }																		/* Article sections */
-h4 { font-size: 1.5rem; } 																		/* Smaller stuff */
-h5 { font-size: 2rem; font-family: Bytesized; color: white; }								   /* Reserved for captions*/
+h1 { font-size: 3.5rem; }                                                                         /* Large titles */
+h2 { font-size: 3rem;    text-decoration-line: underline; text-decoration-color: var(--cyan); }    /* Abstracts */
+h3 { font-size: 2rem; }                                                                        /* Article sections */
+h4 { font-size: 1.5rem; }                                                                         /* Smaller stuff */
+h5 { font-size: 2rem; font-family: Bytesized; color: white; }                                   /* Reserved for captions*/
 
 
 /*----------Text and Images---------*/
 p, i, em, figcaption, li, code {
-	margin: 0px;
-	font-size: 1rem;
-	margin-bottom: 20px;
-	text-align: justify;
-	color: white;
-	font-family: Gidole;
+    margin: 0px;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    text-align: justify;
+    color: white;
+    font-family: Gidole;
 }
 
 figcaption {
-	font-size: 0.75rem;
-	padding-bottom: 1rem;
-	text-align: center;
+    font-size: 0.75rem;
+    padding-bottom: 1rem;
+    text-align: center;
 }
 
-i, em { color: var(--cyan); }
-code { font-family: RobotoCondensed; }
-img, figure { margin: auto; }
-figure, video { width: 100%; }
+i, em           { color: var(--cyan); }
+code            { font-family: RobotoCondensed; }
+img, figure     { margin: auto; }
+figure, video   { width: 100%; }
 
 
 /*----------Links---------*/
 a:link {
-	color: var(--cyan2);
-	border-color: #000000;
-	transition: background-color 0.5s ease-in-out, border-color 0.3s ease-in-out;
-	font-family: DDIN;
+    color: var(--cyan2);
+    border-color: #000000;
+    transition: background-color 0.5s ease-in-out, border-color 0.3s ease-in-out;
+    font-family: DDIN;
 }
 
 a:hover {
-	background-color: #81818140;
-	border: 2px dashed var(--cyandark);
-	margin: -2px;
+    background-color: #81818140;
+    border: 2px dashed var(--cyandark);
+    margin: -2px;
 }
 
-a:visited { color: var(--visited); }
-a:active { color: blue; }
+a:visited   { color: var(--visited); }
+a:active    { color: blue; }
 
-.nothover:hover {				/* For links that shouldn't be highlighted */
-	border: 0px none;
-	margin: 0px;
-	background-color: transparent;
-	color: transparent;
+.nothover:hover {                /* For links that shouldn't be highlighted */
+    border: 0px none;
+    margin: 0px;
+    background-color: transparent;
+    color: transparent;
 }
 
-.notvisited:visited { color: var(--cyan2); }	/* For links that should not be highlighted when visited */
+.notvisited:visited { color: var(--cyan2); }    /* For links that should not be highlighted when visited */
 
 
 /*----------Tables---------*/
 table {
-	color: white;
-	border-spacing: 0px;
+    color: white;
+    border-spacing: 0px;
 }
 
-td { padding: 10px; }
-th { font-size: 1.05rem; }
+td      { padding: 10px; }
+th      { font-size: 1.05rem; }
 
-.row-a { background-color: black; }
-.row-b { background-color: var(--grey); }
+.row-a  { background-color: black; }
+.row-b  { background-color: var(--grey); }
 
 
 /*----------Lists---------*/
@@ -138,34 +138,34 @@ li { margin-bottom: auto; }
 @font-face { font-family: UAVOSD; src: url("/assets/font/UAVOSD.ttf"); }
 
 .font-bytesized { font-family: Bytesized; }
-.font-fp { font-family: FreePixel; }
-.font-vga { font-family: VGA; }
-.font-DDIN { font-family: DDIN; }
-.font-DDINBold { font-family: DDINBold; }
+.font-fp        { font-family: FreePixel; }
+.font-vga       { font-family: VGA; }
+.font-DDIN      { font-family: DDIN; }
+.font-DDINBold  { font-family: DDINBold; }
 
 
 /*----------Tags---------*/
 .tag-c {
-	border: 3px solid var(--cyan);
-	width: 100%;
-	margin: 0.15rem;
+    border: 3px solid var(--cyan);
+    width: 100%;
+    margin: 0.15rem;
 }
 
 .tag-img {
-	background-color: var(--cyan);
-	margin: 0px;
-	width: 2.5rem;
+    background-color: var(--cyan);
+    margin: 0px;
+    width: 2.5rem;
 }
 
 .tag-txt {
-	background-color: var(--grey);
-	color: white;
-	margin: 0px 2px 0px 2px;
-	font-family: VGA;
-	text-shadow: black 2px 2px;
-	letter-spacing: -1px;
-	padding: 0.2rem;
-	width: 100%;
+    background-color: var(--grey);
+    color: white;
+    margin: 0px 2px 0px 2px;
+    font-family: VGA;
+    text-shadow: black 2px 2px;
+    letter-spacing: -1px;
+    padding: 0.2rem;
+    width: 100%;
 }
 
 
@@ -173,85 +173,85 @@ li { margin-bottom: auto; }
 .title { width: var(--titlewidth); }
 
 .title-c {
-	margin-top: 1rem;
-	padding: 1rem;
-	background-color: white;
-	background-color: #FFFFFF40;
-	border-left: 3px solid var(--cyan);
-	backdrop-filter: blur(10px);
-	animation: expandTitle 0.75s var(--curve-expo) forwards, titleOverflow 1s forwards;
+    margin-top: 1rem;
+    padding: 1rem;
+    background-color: white;
+    background-color: #FFFFFF40;
+    border-left: 3px solid var(--cyan);
+    backdrop-filter: blur(10px);
+    animation: expandTitle 0.75s var(--curve-expo) forwards, titleOverflow 1s forwards;
 }
 
 .title-back {
-	position:absolute;
-	top: 0px;
-	left: 0px;
-	z-index: -1;
-	width: var(--titlewidth);
-	height: 100%;
-	padding: 1rem;				/* This has to be the same as title-c*/
-	filter: blur(3px);
-	opacity: 0.2;
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
+    position:absolute;
+    top: 0px;
+    left: 0px;
+    z-index: -1;
+    width: var(--titlewidth);
+    height: 100%;
+    padding: 1rem;                /* This has to be the same as title-c*/
+    filter: blur(3px);
+    opacity: 0.2;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .content-c {
-	width: var(--bodywidth);
-	background-color: black;
-	margin: auto;
-	overflow: hidden;			/* Required to avoid top/bottom margin collapsing*/
+    width: var(--bodywidth);
+    background-color: black;
+    margin: auto;
+    overflow: hidden;            /* Required to avoid top/bottom margin collapsing*/
 }
 
 .content { margin: 40px; }
 
 .abstract {
-	width: var(--bodywidth);
-	position: relative;
-	margin-top: 3rem;
-	background-color: black;
+    width: var(--bodywidth);
+    position: relative;
+    margin-top: 3rem;
+    background-color: black;
 }
 
-.abstract-txt { margin: 2rem; }
-.endsig { width: 2.5rem; }
+.abstract-txt   { margin: 2rem; }
+.endsig         { width: 2.5rem; }
 
 /* For framed photos */
 .framed-photo-borders {
-	background-color: white;
-	aspect-ratio: 6/7;
-	box-shadow: 0rem 0rem 2rem rgba(0, 0, 0, 0.5);
-	border: 1px solid white;		/* This is required because of CSS margin collapsing. If not pressent, the childs margin will apply to this div */
+    background-color: white;
+    aspect-ratio: 6/7;
+    box-shadow: 0rem 0rem 2rem rgba(0, 0, 0, 0.5);
+    border: 1px solid white;        /* This is required because of CSS margin collapsing. If not pressent, the childs margin will apply to this div */
 }
 
 .framed-photo {
-	margin-top: 8%;
-	aspect-ratio: 1/1;
-	width: 85%;
-	background-size: cover;
-	background-position: center;
-	background-repeat: no-repeat;
-	background-clip: border-box;
+    margin-top: 8%;
+    aspect-ratio: 1/1;
+    width: 85%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-clip: border-box;
 }
 
 
 /*----------Responsive Design---------*/
 /*----------Medium---------*/
 @media screen and (max-width: 768px) {
-	:root {	
-		--navbarwidth: 97vw;
-		--bodywidth: 95vw;
-		--titlewidth: 95vw;
-		--footerwidth: 95vw;
-	}
-	html { font-size: 16px; }
+    :root {    
+        --navbarwidth: 97vw;
+        --bodywidth: 95vw;
+        --titlewidth: 95vw;
+        --footerwidth: 95vw;
+    }
+    html            { font-size: 16px; }
 
-	.img-caption { flex-wrap: wrap; }
+    .img-caption    { flex-wrap: wrap; }
 }
 
 /*----------Small---------*/
 @media screen and (max-width: 640px) {
-	html { font-size: 12px; }
-	.content { margin: 20px; }
-	.img-responsive { width: 100%; }				/* Makes the image take up the whole width once the viewport is small enough*/
+    html            { font-size: 12px; }
+    .content        { margin: 20px; }
+    .img-responsive { width: 100%; }                /* Makes the image take up the whole width once the viewport is small enough*/
 }
