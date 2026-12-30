@@ -125,21 +125,16 @@ li { margin-bottom: auto; }
 
 
 /*----------Fonts---------*/
-@font-face { font-family: Bytesized; src: url("/assets/font/Bytesized.ttf"); }
-@font-face { font-family: Gidole; src: url("/assets/font/Gidole.ttf"); }
-@font-face { font-family: Mussels; src: url("/assets/font/Mussels.otf"); }
-@font-face { font-family: VGA; src: url("/assets/font/PerfectVGA437.ttf"); }
-@font-face { font-family: Roboto; src: url("/assets/font/Roboto.ttf"); }
-@font-face { font-family: RobotoCondensed; src: url("/assets/font/RobotoCondensed.ttf"); }
-@font-face { font-family: RobotoCondensedIt; src: url("/assets/font/RobotoCondensedIt.ttf"); }
-@font-face { font-family: Supply; src: url("/assets/font/Supply.otf"); }
-@font-face { font-family: DDIN; src: url("/assets/font/D-DIN.ttf"); }
-@font-face { font-family: DDINBold; src: url("/assets/font/D-DINBold.ttf"); }
-@font-face { font-family: UAVOSD; src: url("/assets/font/UAVOSD.ttf"); }
+@font-face { font-family: Bytesized;            src: url("/assets/font/Bytesized.ttf"); }
+@font-face { font-family: DDIN;                 src: url("/assets/font/D-DIN.ttf"); }
+@font-face { font-family: DDINBold;             src: url("/assets/font/D-DINBold.ttf"); }
+@font-face { font-family: Gidole;               src: url("/assets/font/Gidole.ttf"); }
+@font-face { font-family: Mussels;              src: url("/assets/font/Mussels.otf"); }
+@font-face { font-family: Roboto;               src: url("/assets/font/Roboto.ttf"); }
+@font-face { font-family: RobotoCondensed;      src: url("/assets/font/RobotoCondensed.ttf"); }
+@font-face { font-family: RobotoCondensedIt;    src: url("/assets/font/RobotoCondensedIt.ttf"); }
 
 .font-bytesized { font-family: Bytesized; }
-.font-fp        { font-family: FreePixel; }
-.font-vga       { font-family: VGA; }
 .font-DDIN      { font-family: DDIN; }
 .font-DDINBold  { font-family: DDINBold; }
 
@@ -161,7 +156,7 @@ li { margin-bottom: auto; }
     background-color: var(--grey);
     color: white;
     margin: 0px 2px 0px 2px;
-    font-family: VGA;
+    font-family: Bytesized;
     text-shadow: black 2px 2px;
     letter-spacing: -1px;
     padding: 0.2rem;
