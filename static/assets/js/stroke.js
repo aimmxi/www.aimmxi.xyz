@@ -24,12 +24,12 @@ const brushes = [
 const curves = [
     {   // 0: Exponential
         canvasWidth:    300,        // (px) Canvas dimms are 300 x 150
-        canvasHeight:   150,
+        canvasHeight:   225,
         drawFunction:   0,          // Which draw function should be used 
         path: [
-            { x: 0.20,      y: 0.80 },
-            { x: 0.3,       y: 0.20 },
-            { x: 0.80,      y: 0.20 },
+            { x: 0.15,      y: 0.75 },
+            { x: 0.30,      y: 0.30 },
+            { x: 0.85,      y: 0.25 },
         ],
     }
 ];
@@ -48,17 +48,21 @@ function startDrawStroke() {
     for (let canvas of canvases) {
         // Read the arguments for this stroke
         const args = {
-            brushId       : canvas.getAttribute("data-brush"),
-            curveId       : canvas.getAttribute("data-curve"),
-            separation    : Number(canvas.getAttribute("data-sep")),        // Guess who got bit by JS's type system :P
-            strokeDelay   : canvas.getAttribute("data-stroke-delay"),
-            startDelay    : canvas.getAttribute("data-start-delay"),
-            strokeSize    : canvas.getAttribute("data-size"),
-            brushImages   : [],
+            brushId         : canvas.getAttribute("data-brush"),
+            curveId         : canvas.getAttribute("data-curve"),
+            separation      : Number(canvas.getAttribute("data-sep")),        // Guess who got bit by JS's type system :P
+            strokeDelay     : canvas.getAttribute("data-stroke-delay"),
+            startDelay      : canvas.getAttribute("data-start-delay"),
+            strokeSize      : canvas.getAttribute("data-size"),
+            deviationX      : canvas.getAttribute("data-dev-x"),
+            deviationY      : canvas.getAttribute("data-dev-y"),
+            brushImages     : [],
         };
 
         // Canvas setup
-        const ctx = canvas.getContext("2d");
+        const ctx       = canvas.getContext("2d");
+        canvas.width    = curves[args.curveId].canvasWidth;
+        canvas.height   = curves[args.curveId].canvasHeight;
 
         // Number of images that have fully loaded
         let loadedCount = 0;
@@ -147,13 +151,17 @@ function quadraticBezier(args, t) {
 
     // Calculate the X and Y coordinates with the quadratic Bezier formula.
     // (1 - t)^2 * P0 + 2(1- t) * t * P1 + t^2 * P2
-    const xp =  (1 - t) * (1 - t) * curve[0].x +
+    let xp =    (1 - t) * (1 - t) * curve[0].x +
                 2 * (1 - t) * t *   curve[1].x +
                 t * t *             curve[2].x;
 
-    const yp =  (1 - t) * (1 - t) * curve[0].y +
+    let yp =    (1 - t) * (1 - t) * curve[0].y +
                 2 * (1 - t) * t *   curve[1].y +
                 t * t *             curve[2].y;
+
+    // Apply deviation to the points
+    xp = xp + (Math.random() - 0.5) * 2 * args.deviationX; 
+    yp = yp + (Math.random() - 0.5) * 2 * args.deviationY; 
 
     // It has to be stretched to the height and width of the canvas
     return { x: xp * curves[args.curveId].canvasWidth , y: yp * curves[args.curveId].canvasHeight };

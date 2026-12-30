@@ -51,7 +51,6 @@ svg{visibility: hidden; height: 0px;}
 /*----------Leaves---------*/
 .leaf-stroke-top-c, .leaf-stroke-bottom-c{
 	width: 45%;
-	aspect-ratio: 2/1;
 }
 
 .leaf-stroke-top-c{
