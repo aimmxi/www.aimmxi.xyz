@@ -1,5 +1,5 @@
 ---
-title: "TL-SG1008D plate"
+title: "TL-SG1008D Plate"
 subtitle: ""
 description: '10" rack mountable plate for the TPLink TL-SG1008D switch.'
 thingiverse: "https://www.thingiverse.com/thing:7015128"

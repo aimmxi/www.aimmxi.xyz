@@ -1,5 +1,5 @@
 ---
-title: '10" Rack drawer'
+title: '10" Rack Drawer'
 subtitle: ""
 description: 'Simple 10" rack mountable drawer.'
 thingiverse: "https://www.thingiverse.com/thing:7015156"

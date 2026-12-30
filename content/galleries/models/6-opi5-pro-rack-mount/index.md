@@ -1,5 +1,5 @@
 ---
-title: "OPi 5 Pro plate"
+title: "OPi 5 Pro Plate"
 subtitle: ""
 description: '10" rack mountable plate + case + fan mount for the Orange Pi 5 Pro.'
 thingiverse: "https://www.thingiverse.com/thing:7015149"
